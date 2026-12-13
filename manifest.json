@@ -1,0 +1,20 @@
+{
+  "id": "theme-macos",
+  "name": "macOS theme",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.7.0",
+  "description": "Native macOS look: system blue, plain sidebar and the page set flush in the window.",
+  "author": "atomd",
+  "api": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "macos",
+        "name": "macOS",
+        "path": "themes/macos.json"
+      }
+    ]
+  },
+  "icon": "icon.svg",
+  "repo": "ryzencool/atomd-theme-macos"
+}

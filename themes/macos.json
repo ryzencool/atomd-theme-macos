@@ -1,0 +1,36 @@
+{
+  "atomdTheme": 2,
+  "cssVars": {
+    "theme": {
+      "window-material": "sidebar",
+      "surface-window": "transparent",
+      "surface-sidebar": "transparent",
+      "seam-sidebar": "transparent",
+      "seam-tabbar": "transparent",
+      "seam-split": "var(--border)",
+      "tab-shape": "attached",
+      "tab-height": "32px",
+      "tab-radius": "10px",
+      "tab-active": "var(--background)",
+      "tab-hover": "color-mix(in srgb, var(--foreground) 5%, transparent)",
+      "radius": "0.5rem",
+      "font-sans": "-apple-system"
+    },
+    "light": {
+      "background": "#ffffff",
+      "foreground": "#1d1d1f",
+      "primary": "#007aff",
+      "border": "#e3e3e6",
+      "surface-tabbar": "#f2f2f4",
+      "sidebar-selected": "color-mix(in srgb, #000000 9%, transparent)"
+    },
+    "dark": {
+      "background": "#1e1e1e",
+      "foreground": "#f5f5f7",
+      "primary": "#0a84ff",
+      "border": "#38383a",
+      "surface-tabbar": "#262626",
+      "sidebar-selected": "color-mix(in srgb, #ffffff 12%, transparent)"
+    }
+  }
+}
