@@ -1,7 +1,7 @@
 {
   "id": "theme-macos",
   "name": "macOS theme",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAtomdVersion": "1.7.0",
   "description": "Native macOS look: system blue, plain sidebar and the page set flush in the window.",
   "author": "atomd",

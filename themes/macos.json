@@ -10,6 +10,7 @@
       "seam-split": "var(--border)",
       "tab-shape": "attached",
       "tab-height": "32px",
+      "tab-top": "8px",
       "tab-radius": "10px",
       "tab-active": "var(--background)",
       "tab-hover": "color-mix(in srgb, var(--foreground) 5%, transparent)",

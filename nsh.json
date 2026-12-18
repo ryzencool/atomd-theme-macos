@@ -1,8 +1,8 @@
 {
   "name": "macOS theme",
   "id": "dev.atomd.plugin.theme-macos",
-  "version": "1.0.0",
-  "build": 1,
+  "version": "1.0.1",
+  "build": 2,
   "entry": "App.tsx",
   "capabilities": {
     "host": []
