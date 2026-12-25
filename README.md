@@ -1,5 +1,7 @@
 # macOS for atomd
 
+[简体中文](README.zh-CN.md)
+
 Native macOS look: system blue, plain sidebar and the page set flush in the window.
 
 ![macOS, light](previews/light.png)

@@ -1,9 +1,17 @@
 {
   "id": "theme-macos",
-  "name": "macOS theme",
-  "version": "1.0.1",
+  "name": {
+    "en": "macOS theme",
+    "zh-CN": "macOS 主题",
+    "zh-TW": "macOS 主題"
+  },
+  "version": "1.0.2",
   "minAtomdVersion": "1.7.0",
-  "description": "Native macOS look: system blue, plain sidebar and the page set flush in the window.",
+  "description": {
+    "en": "Native macOS look: system blue, plain sidebar and the page set flush in the window.",
+    "zh-CN": "macOS 原生外观：系统蓝，朴素的侧边栏，页面与窗口齐平。",
+    "zh-TW": "macOS 原生外觀：系統藍，樸素的側邊欄，頁面與視窗齊平。"
+  },
   "author": "atomd",
   "api": 1,
   "contributes": {
